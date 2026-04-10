@@ -7,9 +7,9 @@ st.set_page_config(page_title="EV Bat Match", page_icon="🔋", layout="centered
 # --- สไตล์การตกแต่ง (CSS) ให้ดูทันสมัย ---
 st.markdown("""
     <style>
-    .main { background-color: #0e1117; color: white; }
+    .main { background-color: #ffffff; color: #111111; }
     .stButton>button { width: 100%; border-radius: 20px; background-color: #2e7d32; color: white; }
-    .price-card { padding: 15px; border-radius: 10px; background-color: #1e1e1e; border: 1px solid #2e7d32; margin-bottom: 10px; }
+    .price-card { padding: 15px; border-radius: 10px; background-color: #f9f9f9; border: 1px solid #2e7d32; margin-bottom: 10px; color: #111111; }
     </style>
     """, unsafe_allow_html=True)
 
